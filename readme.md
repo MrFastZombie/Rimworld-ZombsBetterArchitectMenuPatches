@@ -30,4 +30,98 @@ The default locations of your mods folders are listed below (credit to the Rimwo
 
 ## Included mods
 
-TODO: add links to supported mods (there's a lot :( )
+[XML Extensions](https://steamcommunity.com/id/Imranfish/myworkshopfiles/?appid=294100)
+
+[(DHM)MyDogsHouse](https://steamcommunity.com/sharedfiles/filedetails/?id=3490848177)
+
+[(Og) Another Wall Turret Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3224715810)
+
+[Animals at Work — Plowing](https://steamcommunity.com/sharedfiles/filedetails/?id=3766198499)
+
+[Barbs And Moats](https://steamcommunity.com/sharedfiles/filedetails/?id=3601561731)
+
+[Chicken Nests](https://steamcommunity.com/sharedfiles/filedetails/?id=3261309547)
+
+[Coal Expanded Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=2560551007)
+
+[Customize Weapon](https://steamcommunity.com/sharedfiles/filedetails/?id=3550585103)
+
+[Deep Analysis](https://steamcommunity.com/sharedfiles/filedetails/?id=3755207552)
+
+[Diagonal Walls 2](https://steamcommunity.com/sharedfiles/filedetails/?id=2859965620)
+
+[Expert Stairs](https://steamcommunity.com/sharedfiles/filedetails/?id=3688237449)
+
+[Field Tents](https://steamcommunity.com/sharedfiles/filedetails/?id=3823513030)
+
+[Folding Screen](https://steamcommunity.com/sharedfiles/filedetails/?id=2982680184)
+
+[Fuel Economy Continued](https://github.com/emipa606/FuelEconomy)
+
+[MediStation](https://steamcommunity.com/sharedfiles/filedetails/?id=3791910009)
+
+[More Birds - Shorebirds](https://steamcommunity.com/sharedfiles/filedetails/?id=3763588872)
+
+[Annie, Are You OK?](https://steamcommunity.com/sharedfiles/filedetails/?id=3833151045)
+
+[Run and Hide Continued](https://github.com/emipa606/RunAndHide)
+
+[Seamless Embrasures](https://steamcommunity.com/sharedfiles/filedetails/?id=2290689449)
+
+[Simple Wall](https://steamcommunity.com/sharedfiles/filedetails/?id=3625587148)
+
+[SimpleStairs 1.7](https://steamcommunity.com/sharedfiles/filedetails/?id=3852693103)
+
+[Stayin' Alive - CPR & Resuscitation](https://steamcommunity.com/sharedfiles/filedetails/?id=3768870828)
+
+[Survivalist Equipment All-In-One](https://steamcommunity.com/sharedfiles/filedetails/?id=3528038996)
+
+[Trading Spot Rewritten](https://steamcommunity.com/sharedfiles/filedetails/?id=3780903689)
+
+[Tribal Furniture](https://steamcommunity.com/sharedfiles/filedetails/?id=3671245310)
+
+[Tribal Siege Raids](https://steamcommunity.com/sharedfiles/filedetails/?id=3697533935)
+
+[Wall Vitals Monitor](https://steamcommunity.com/sharedfiles/filedetails/?id=3655382525)
+
+[Wider Marriage Spot](https://steamcommunity.com/sharedfiles/filedetails/?id=3358393642)
+
+[(AV) Mechanoid Spots 1.6](https://steamcommunity.com/sharedfiles/filedetails/?id=3647785280)
+
+[(LTS)Furnishing 1.7](https://steamcommunity.com/sharedfiles/filedetails/?id=3848880397)
+
+[Alpha Vehicles - Early Flight](https://steamcommunity.com/sharedfiles/filedetails/?id=3746459582)
+
+[Alpha Vehicles - Neolithic](https://steamcommunity.com/sharedfiles/filedetails/?id=3028675048)
+
+[Angled Hull Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3542377046)
+
+[Cloth Production](https://steamcommunity.com/sharedfiles/filedetails/?id=3657439306)
+
+[Dried Fish](https://steamcommunity.com/sharedfiles/filedetails/?id=3773705093)
+
+[Frontline Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3817025489)
+
+[Melee Animation](https://steamcommunity.com/sharedfiles/filedetails/?id=2944488802)
+
+[Salted Meat](https://steamcommunity.com/sharedfiles/filedetails/?id=2606419180)
+
+[The Profaned](https://steamcommunity.com/sharedfiles/filedetails/?id=3202008037)
+
+[Thin Walls](https://steamcommunity.com/sharedfiles/filedetails/?id=3808584418)
+
+[Vehicles - Skyranger Continued](https://github.com/emipa606/VehiclesSkyranger)
+
+[(DG)Wall Mounted Function Furniture](https://steamcommunity.com/sharedfiles/filedetails/?id=3807382130)
+
+[(FM) Furniture Expanded Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=3537360590)
+
+[(LTS)Biosphere](https://steamcommunity.com/sharedfiles/filedetails/?id=3217394931)
+
+[Adobe Abode continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3522208443)
+
+[Bridgello](https://steamcommunity.com/sharedfiles/filedetails/?id=932124891)
+
+[Leeani Playable Race Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3151216431)
+
+[Better Architect Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=3563882422)
