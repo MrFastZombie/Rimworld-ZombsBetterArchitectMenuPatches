@@ -28,9 +28,7 @@ The default locations of your mods folders are listed below (credit to the Rimwo
 3. Linux (Standalone):`~/.steam/steam/steamapps/common/RimWorld/Mods`
 4. Linux (GOG): `/home/<user>/GOG/Games/RimWorld/game/Mods/`
 
-## Included mods
-
-[XML Extensions](https://steamcommunity.com/id/Imranfish/myworkshopfiles/?appid=294100)
+## Supported mods
 
 [(DHM)MyDogsHouse](https://steamcommunity.com/sharedfiles/filedetails/?id=3490848177)
 
