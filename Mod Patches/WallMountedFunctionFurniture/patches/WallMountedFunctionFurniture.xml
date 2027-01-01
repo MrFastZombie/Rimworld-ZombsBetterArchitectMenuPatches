@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/ThingDef[defName="WMFF_WallMountedVitalsmonitor"]</xpath>
+        <value>
+            <designationCategory>Ferny_Medical</designationCategory>
+        </value>
+    </Operation>
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/ThingDef[defName="WMFF_WallMountedPenMarker"]</xpath>
+        <value>
+            <designationCategory>Ferny_Ranching</designationCategory>
+        </value>
+    </Operation>
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/ThingDef[defName="WMFF_WallMountedDresser"]</xpath>
+        <value>
+            <designationCategory>Ferny_Bedroom</designationCategory>
+        </value>
+    </Operation>
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/ThingDef[defName="WMFF_WallMountedSprinkler"]</xpath>
+        <value>
+            <designationCategory>Ferny_Farming</designationCategory>
+        </value>
+    </Operation>
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/ThingDef[defName="WMFF_WallMountedBlackboard"]</xpath>
+        <value>
+            <designationCategory>Ferny_Childhood</designationCategory>
+        </value>
+    </Operation>
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/ThingDef[defName="WMFF_WallDrape"]</xpath>
+        <value>
+            <designationCategory>Ferny_Decorations</designationCategory>
+        </value>
+    </Operation>
+</Patch>

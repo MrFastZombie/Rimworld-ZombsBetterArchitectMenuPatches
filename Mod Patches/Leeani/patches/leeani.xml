@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/ThingDef[defName="LoordThrone"]</xpath>
+        <value>
+            <designationCategory>Ferny_Seating</designationCategory>
+        </value>
+    </Operation>
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/ThingDef[defName="BanquetChair"]</xpath>
+        <value>
+            <designationCategory>Ferny_Seating</designationCategory>
+        </value>
+    </Operation>
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/ThingDef[defName="BanquetTable"]</xpath>
+        <value>
+            <designationCategory>Ferny_Tables</designationCategory>
+        </value>
+    </Operation>
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/ThingDef[defName="LeeaniStoneBrazier"]</xpath>
+        <value>
+            <designationCategory>Ferny_Lighting</designationCategory>
+        </value>
+    </Operation>
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/ThingDef[@Name="LeeaniLampBase"]</xpath>
+        <value>
+            <designationCategory>Ferny_Lighting</designationCategory>
+        </value>
+    </Operation>
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/ThingDef[defName="LeeaniWinePress" or defName="LeeaniCiderKeg" or defName="LeeaniWineKeg" or defName="Leeani" or defName="IndustrialCiderKeg" or defName="IndustrialWineVat"]</xpath>
+        <value>
+            <designationCategory>Ferny_Kitchen</designationCategory>
+        </value>
+    </Operation>
+</Patch>

@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <Operation Class="XmlExtensions.Conditional">
+        <xpath>Defs/DesignationCategoryDef[defName="Hygiene"]</xpath>
+        <caseTrue> <!-- If Hygiene category exists -->
+            <Operation Class="XmlExtensions.PatchOperationAddOrReplace"> <!-- Move Well & Pump to Hygiene category -->
+                <xpath>Defs/ThingDef[defName="LTS_Well" or defName = "LTS_Pump"]</xpath>
+                <value>
+                    <designationCategory>Hygiene</designationCategory>
+                </value>
+            </Operation>
+        </caseTrue>
+    </Operation>
+</Patch>

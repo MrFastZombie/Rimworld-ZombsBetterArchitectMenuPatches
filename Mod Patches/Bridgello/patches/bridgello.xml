@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/TerrainDef[defName="BridgetJonesForBridgello"]</xpath>
+        <value>
+            <designationCategory>Ferny_Foundations</designationCategory>
+        </value>
+    </Operation>
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/ThingDef[defName="BridgelloRailingone" or defName="BridgelloRailingVertone"]</xpath>
+        <value>
+            <designationCategory>Ferny_Foundations</designationCategory>
+        </value>
+    </Operation>
+</Patch>

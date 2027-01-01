@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/ThingDef[defName="Gomi_FloorFence" or defName="Gomi_GLFloorFence" or defName="Gomi_GLHandrail" or defName="Gomi_GLHighWall" or defName="Gomi_Handrail" or defName="Gomi_RGKFloorFence" or defName="Gomi_RGKHandrail" or defName="Gomi_RGKHighWall" or defName="Gomi_SimpleStair" or defName="Gomi_HighWall" or defName="Gomi_HighWallShootable"]</xpath>
+        <value>
+            <designationCategory>MFZ_Stairs</designationCategory>
+        </value>
+    </Operation>
+</Patch>

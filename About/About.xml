@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Zomb's Better Architect Menu Patches</name>
+	<author>MrFastZombie</author>
+	<packageId>mrfastzombie.bam.patches</packageId>
+	<supportedVersions>
+		<li>1.6</li>
+		<li>1.7</li>
+	</supportedVersions>
+	<modDependencies> <!-- XML Extensions has an Add OR Replace operation which should be vanilla IMO -->
+		<li>
+			<packageId>ferny.betterarchitect</packageId>
+			<displayName>Better Architect Menu</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/3563882422</steamWorkshopUrl>
+		</li>
+		<li>
+			<packageId>imranfish.xmlextensions</packageId>
+			<displayName>XML Extensions</displayName>
+			<downloadUrl>https://github.com/15adhami/XmlExtensions/releases</downloadUrl>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/2574315206</steamWorkshopUrl>
+		</li>
+	</modDependencies>
+	<description>Personal patches for Better Architect Menu.</description>
+	<loadAfter>
+		<li>Ludeon.Rimworld</li>
+		<li>Ludeon.Rimworld.Royalty</li>
+		<li>Ludeon.Rimworld.Ideology</li>
+		<li>Ludeon.Rimworld.Biotech</li>
+		<li>Ludeon.Rimworld.Anomaly</li>
+		<li>imranfish.xmlextensions</li>
+		<li>limetreesnake.furnishing</li>
+		<li>ferny.betterarchitect</li>
+		<li>proxyer.smallshelf</li>
+		<li>mrcakeguy.stayinalive</li>
+		<li>cwedin.mechstations</li>
+		<li>xercaine.wallvitalsmonitor</li>
+		<li>wallmounted.functionfurniture</li>
+		<li>asiimoves.medistation</li>
+		<li>ods.deepanalysis</li>
+		<li>nachotoast.tradingspot</li>
+		<li>co.uk.epicguru.meleeanimation</li>
+		<li>inglix.widermarriagespot</li>
+		<li>mlie.runandhide</li>
+		<li>zal.leeani</li>
+		<li>botchjob.profaned</li>
+		<li>lordfelix.fieldtents</li>
+		<li>royaltea.animalsatwork.plowing</li>
+		<li>drilledhead.mydogshouse</li>
+		<li>farxmai2.vfestandalone</li>
+		<li>sicafe.foldingscreen</li>
+		<li>xercaine.tribal.furniture</li>
+		<li>owlchemist.chickennests</li>
+		<li>mlie.coalexpanded</li>
+		<li>11bullets.shorebirds</li>
+		<li>wilco.svpackage</li>
+		<li>regen.clothproduction</li>
+		<li>gsvoddintent.driedfish</li>
+		<li>argon.saltedmeatremake</li>
+		<li>kaeh.jkn.adobeabode</li>
+		<li>vortex.customizeweapon</li>
+		<li>limetreesnake.biosphere</li>
+		<li>og.another.wall.turret.mod</li>
+		<li>pjerri.tribalsiegeraids</li>
+		<li>sgtbruce.barbsandmoats</li>
+		<li>xercaine.thinwalls</li>
+		<li>sarg.alphavehiclesearlyflight</li>
+		<li>sarg.alphavehiclesneolithic</li>
+		<li>serinairo.frontlineworkshop</li>
+		<li>mlie.vehiclesskyranger</li>
+		<li>nuanki.angledhullexpansion</li>
+		<li>tenninetysix.annieareyouok</li>
+		<li>mlie.fueleconomy</li>
+		<li>chv.diagonalwalls2</li>
+		<li>neronix17.embrasures</li>
+		<li>xercaine.tribal.simplewall</li>
+		<li>rimiris.simplestairs17</li>
+		<li>milple.expertstairs</li>
+		<li>shinzy.bridgello</li>
+	</loadAfter>
+	<loadBefore>
+		<li>koberiddle.betterarchitectmenu.tweaks</li>
+	</loadBefore>
+</ModMetaData>

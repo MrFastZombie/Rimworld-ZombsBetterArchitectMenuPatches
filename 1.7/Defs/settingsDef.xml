@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <XmlExtensions.SettingsMenuDef>
+        <modId>mrfastzombie.bam.patches</modId>  <!-- Mod identifier, PackageID is standard -->
+        <label>Zomb's Architect Menu Patches</label> <!-- This is what displays as your mod's name -->
+        <settings>                 <!-- This is where you define what settings are in the settings menu -->
+            <li Class="XmlExtensions.Setting.Checkbox"> <!-- Can use any class from XmlExtensions.Setting -->
+                <key>movestairs</key>
+                <label>Move Expert Stairs category to Structure</label>
+                <defaultValue>true</defaultValue>       <!-- You should repeat the defaultValue here to ensure no possible bugs -->
+            </li>
+        </settings>
+    </XmlExtensions.SettingsMenuDef>
+</Defs>

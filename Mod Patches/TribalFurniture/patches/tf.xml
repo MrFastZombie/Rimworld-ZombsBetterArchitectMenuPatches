@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/ThingDef[defName="XER_TribalTableSculpting" or defName="XER_TribalTableStonecutter" or defName="XER_TribalTailoringBench"]</xpath>
+        <value>
+            <designationCategory>Ferny_Production</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/ThingDef[defName="XER_TribalTableButcher" or defName="XER_TribalFueledStove"]</xpath>
+        <value>
+            <designationCategory>Ferny_Kitchen</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/ThingDef[defName="XER_TribalResearchBench"]</xpath>
+        <value>
+            <designationCategory>Ferny_ResearchProduction</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/ThingDef[defName="XER_TribalRefinery"]</xpath>
+        <value>
+            <designationCategory>Ferny_ProcessingProduction</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/ThingDef[defName="XER_SlabSeat"]</xpath>
+        <value>
+            <designationCategory>Ferny_Seating</designationCategory>
+        </value>
+    </Operation>
+</Patch>

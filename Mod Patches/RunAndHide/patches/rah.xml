@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/ThingDef[defName="BunkerSpot"]</xpath>
+        <value>
+            <designationCategory>Ferny_ColonyLocations</designationCategory>
+        </value>
+    </Operation>
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/ThingDef[defName="AnimalBunkerSpot"]</xpath>
+        <value>
+            <designationCategory>Ferny_ColonyLocations</designationCategory>
+        </value>
+    </Operation>
+</Patch>

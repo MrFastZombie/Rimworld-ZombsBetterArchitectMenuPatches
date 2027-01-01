@@ -1,0 +1,56 @@
+<loadFolders>
+  <v1.6>
+    <li>/</li>
+    <li IfModActive="limetreesnake.furnishing">Mod Patches/LTSfurnishing</li>
+  </v1.6>
+  <v1.7>
+    <li>/</li>
+    <li>1.7</li>
+    <li IfModActive="limetreesnake.furnishing">Mod Patches/LTSfurnishing</li>
+    <li IfModActive="cwedin.mechstations">Mod Patches/MechanoidSpots</li>
+    <li IfModActive="mrcakeguy.stayinalive">Mod Patches/StayinAlive</li>
+    <li IfModActive="xercaine.wallvitalsmonitor">Mod Patches/WallVitalsMonitor</li>
+    <li IfModActive="wallmounted.functionfurniture">Mod Patches/WallMountedFunctionFurniture</li>
+    <li IfModActive="asiimoves.medistation">Mod Patches/Medistation</li>
+    <li IfModActive="ods.deepanalysis">Mod Patches/DeepAnalysis</li>
+    <li IfModActive="nachotoast.tradingspot">Mod Patches/TradingSpotRewritten</li>
+    <li IfModActive="co.uk.epicguru.meleeanimation">Mod Patches/MeleeAnimation</li>
+    <li IfModActive="inglix.widermarriagespot">Mod Patches/WiderMarriageSpot</li>
+    <li IfModActive="mlie.runandhide">Mod Patches/RunAndHide</li>
+    <li IfModActive="zal.leeani">Mod Patches/Leeani</li>
+    <li IfModActive="botchjob.profaned">Mod Patches/Profaned</li>
+    <li IfModActive="lordfelix.fieldtents">Mod Patches/FieldTents</li>
+    <li IfModActive="royaltea.animalsatwork.plowing">Mod Patches/AnimalsAtWorkPlowing</li>
+    <li IfModActive="drilledhead.mydogshouse">Mod Patches/MyDogsHouse</li>
+    <li IfModActive="farxmai2.vfestandalone">Mod Patches/FurnitureExpandedPack</li>
+    <li IfModActive="sicafe.foldingscreen">Mod Patches/FoldingScreen</li>
+    <li IfModActive="xercaine.tribal.furniture">Mod Patches/TribalFurniture</li>
+    <li IfModActive="owlchemist.chickennests">Mod Patches/ChickenNests</li>
+    <li IfModActive="mlie.coalexpanded">Mod Patches/CoalExpanded</li>
+    <li IfModActive="11bullets.shorebirds">Mod Patches/ShoreBirds</li>
+    <li IfModActive="wilco.svpackage">Mod Patches/SurvivalistEquipmentAIO</li>
+    <li IfModActive="regen.clothproduction">Mod Patches/ClothProduction</li>
+    <li IfModActive="gsvoddintent.driedfish">Mod Patches/DriedFish</li>
+    <li IfModActive="argon.saltedmeatremake">Mod Patches/SaltedMeat</li>
+    <li IfModActive="kaeh.jkn.adobeabode">Mod Patches/AdobeAbode</li>
+    <li IfModActive="vortex.customizeweapon">Mod Patches/CustomizeWeapon</li>
+    <li IfModActive="limetreesnake.biosphere">Mod Patches/LTSBiosphere</li>
+    <li IfModActive="og.another.wall.turret.mod">Mod Patches/AnotherWallTurret</li>
+    <li IfModActive="pjerri.tribalsiegeraids">Mod Patches/TribalSiegeRaids</li>
+    <li IfModActive="sgtbruce.barbsandmoats">Mod Patches/BarbsAndMoats</li>
+    <li IfModActive="xercaine.thinwalls">Mod Patches/ThinWalls</li>
+    <li IfModActive="sarg.alphavehiclesearlyflight">Mod Patches/EarlyFlight</li>
+    <li IfModActive="sarg.alphavehiclesneolithic">Mod Patches/NeolithicVehicles</li>
+    <li IfModActive="serinairo.frontlineworkshop">Mod patches/FrontlineWorkshop</li>
+    <li IfModActive="mlie.vehiclesskyranger">Mod Patches/SkyrangerContinued</li>
+    <li IfModActive="nuanki.angledhullexpansion">Mod Patches/AngledHullExpansion</li>
+    <li IfModActive="tenninetysix.annieareyouok">Mod Patches/AnnieAreYouOK</li>
+    <li IfModActive="mlie.fueleconomy">Mod Patches/FuelEconomy</li>
+    <li IfModActive="chv.diagonalwalls2">Mod Patches/DiagWalls2</li>
+    <li IfModActive="neronix17.embrasures">Mod Patches/SeamlessEmbrasures</li>
+    <li IfModActive="xercaine.tribal.simplewall">Mod Patches/SimpleWall</li>
+    <li IfModActive="rimiris.simplestairs17">Mod Patches/SimpleStairs</li>
+    <li IfModActive="milple.expertstairs">Mod Patches/ExpertStairs</li>
+    <li IfModActive="shinzy.bridgello">Mod Patches/Bridgello</li>
+  </v1.7>
+</loadFolders>

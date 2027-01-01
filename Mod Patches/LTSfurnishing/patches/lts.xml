@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	  <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+			<xpath>Defs/ThingDef[@Name="LTS_TableBase"]</xpath>
+			<value>
+				<designationCategory>Ferny_Tables</designationCategory>
+			</value>
+	  </Operation>
+	
+	<!-- Bedroom -->
+	<Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+		<xpath>Defs/ThingDef[defName="LTS_IdanasN"]</xpath>
+		<value>
+			<designationCategory>Ferny_Bedroom</designationCategory>
+		</value>
+	</Operation>
+	<Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+		<xpath>Defs/ThingDef[defName="LTS_IdanasD"]</xpath>
+		<value>
+			<designationCategory>Ferny_Bedroom</designationCategory>
+		</value>
+	</Operation>
+	<Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+		<xpath>Defs/ThingDef[defName="LTS_KoppangD"]</xpath>
+		<value>
+			<designationCategory>Ferny_Bedroom</designationCategory>
+		</value>
+	</Operation>
+	<Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+		<xpath>Defs/ThingDef[defName="LTS_Havsta"]</xpath>
+		<value>
+			<designationCategory>Ferny_Bedroom</designationCategory>
+		</value>
+	</Operation>
+</Patch>

@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <Operation Class="XmlExtensions.FindMod">
+        <mods>
+            <li>aoba.tent</li> <!-- The category is only added with this mod enabled. -->
+        </mods>
+        <packageId>true</packageId>
+        <caseTrue>
+            <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+                <xpath>Defs/ThingDef[@Name="FieldTentBase"]</xpath>
+                <value>
+                    <designationCategory>Ferny_Tents</designationCategory>
+                </value>
+            </Operation>
+        </caseTrue>
+    </Operation>
+</Patch>

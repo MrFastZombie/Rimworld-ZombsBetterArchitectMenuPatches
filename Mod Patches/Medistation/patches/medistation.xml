@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/ThingDef[defName="MS_MediStation"]</xpath>
+        <value>
+            <designationCategory>Ferny_Medical</designationCategory>
+        </value>
+    </Operation>
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/ThingDef[defName="MS_GojuiceStation"]</xpath>
+        <value>
+            <designationCategory>Ferny_Medical</designationCategory>
+        </value>
+    </Operation>
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/ThingDef[defName="MS_WakeupDispenser"]</xpath>
+        <value>
+            <designationCategory>Ferny_Medical</designationCategory>
+        </value>
+    </Operation>
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/ThingDef[defName="MS_YayoCoffeeMachine"]</xpath>
+        <value>
+            <designationCategory>Ferny_Medical</designationCategory>
+        </value>
+    </Operation>
+</Patch>

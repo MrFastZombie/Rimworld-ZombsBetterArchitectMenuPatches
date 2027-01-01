@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/Vehicles.VehicleBuildDef[defName="AV_AlbatrossBII_Blueprint" or defName = "AV_Avro504_Blueprint" or defName = "AV_BleriotXI_Blueprint" or defName = "AV_DelaCierva_Blueprint" or defName = "AV_FokkerTriplane_Blueprint" or defName = "AV_HandleyPage_Blueprint" or defName = "AV_SopwithCamel_Blueprint" or defName = "AV_WrightFlyer_Blueprint"]</xpath>
+        <value>
+            <designationCategory>Ferny_AerialTransport</designationCategory>
+        </value>
+    </Operation>
+</Patch>

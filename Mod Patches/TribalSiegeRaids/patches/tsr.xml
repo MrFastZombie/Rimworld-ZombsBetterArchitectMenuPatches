@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/ThingDef[defName="PJTurret_Catapult" or defName="PJTurret_DoubleCatapult"]</xpath>
+        <value>
+            <designationCategory>Ferny_Weapons</designationCategory>
+        </value>
+    </Operation>
+</Patch>

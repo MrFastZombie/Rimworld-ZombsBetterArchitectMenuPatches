@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/TerrainDef[defName="NotSubstructure"]</xpath>
+        <value>
+            <designationCategory>Ferny_SpacePlatform</designationCategory>
+        </value>
+    </Operation>
+</Patch>

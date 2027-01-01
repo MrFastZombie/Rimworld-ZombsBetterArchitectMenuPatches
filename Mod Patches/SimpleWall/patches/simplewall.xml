@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/ThingDef[defName="XER_SimpleWall"]</xpath>
+        <value>
+            <designationCategory>Ferny_Walls</designationCategory>
+        </value>
+    </Operation>
+</Patch>

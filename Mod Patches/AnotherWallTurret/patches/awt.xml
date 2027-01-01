@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/ThingDef[defName="Og_Turret_Wall_Turret" or defName="Og_Turret_Wall_Riot_Control_Turret" or defName="Og_Turret_Wall_Microwave_Turret"]</xpath>
+        <value>
+            <designationCategory>Ferny_Weapons</designationCategory>
+        </value>
+    </Operation>
+</Patch>

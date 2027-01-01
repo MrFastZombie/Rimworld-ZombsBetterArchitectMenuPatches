@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/ThingDef[defName="DA_BigMultiAnalyzer"]</xpath>
+        <value>
+            <designationCategory>Ferny_ResearchProduction</designationCategory>
+        </value>
+    </Operation>
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/ThingDef[defName="DA_MidMultiAnalyzer"]</xpath>
+        <value>
+            <designationCategory>Ferny_ResearchProduction</designationCategory>
+        </value>
+    </Operation>
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/ThingDef[defName="DA_WallMultiAnalyzer"]</xpath>
+        <value>
+            <designationCategory>Ferny_ResearchProduction</designationCategory>
+        </value>
+    </Operation>
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/ThingDef[defName="DA_TechCrib"]</xpath>
+        <value>
+            <designationCategory>Ferny_Childhood</designationCategory>
+        </value>
+    </Operation>
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/ThingDef[defName="DA_TechChair"]</xpath>
+        <value>
+            <designationCategory>Ferny_Seating</designationCategory>
+        </value>
+    </Operation>
+</Patch>

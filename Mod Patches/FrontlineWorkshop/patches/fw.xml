@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/Vehicles.VehicleBuildDef[defName="FW_JSeventy_Blueprint"]</xpath>
+        <value>
+            <designationCategory>Ferny_GroundTransport</designationCategory>
+        </value>
+    </Operation>
+    <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+        <xpath>Defs/Vehicles.VehicleBuildDef[defName="FW_Wiesel_Blueprint" or defName="FW_TFiftyFive_Blueprint" or defName="FW_105mmHowitzer_Blueprint"]</xpath>
+        <value>
+            <designationCategory>Ferny_MilitaryTransport</designationCategory>
+        </value>
+    </Operation>
+</Patch>

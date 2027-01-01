@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <Operation Class="XmlExtensions.OptionalPatch">
+        <modId>mrfastzombie.bam.patches</modId>
+        <key>movestairs</key>
+        <defaultValue>true</defaultValue>
+        <caseTrue>
+            <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+                <xpath>Defs/DesignationCategoryDef[defName="Milple_Stairs"]</xpath>
+                <value>
+                    <modExtensions>
+                        <li Class="BetterArchitect.NestedCategoryExtension">
+                            <parentCategory>Structure</parentCategory>
+                        </li>
+                    </modExtensions>
+                </value>
+            </Operation>
+        </caseTrue>
+    </Operation>
+</Patch>
